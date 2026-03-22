@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of V M Bhuvanesh, an embedded systems enthusiast building low-level tools, microcontroller projects, and pragmatic software." />
+  <title>V M Bhuvanesh | Embedded Systems Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#home">VB</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle color theme">🌙</button>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Embedded Systems • Low-Level Programming • Linux Tooling</p>
+          <h1>Hi, I'm <span>V M Bhuvanesh</span>.</h1>
+          <p class="lead">
+            I build reliable embedded projects, write pragmatic C/C++ code, and enjoy solving hardware-adjacent problems with a code-first mindset.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="mailto:vmbhuvanesh16@gmail.com?subject=Portfolio%20Inquiry&body=Hi%20Bhuvanesh,%0A%0AI%20came%20across%20your%20portfolio%20and%20wanted%20to%20connect.">Hire Me</a>
+          </div>
+          <ul class="hero-highlights">
+            <li><strong>8.27</strong><span>CGPA in Electronics & Communication</span></li>
+            <li><strong>4+</strong><span>Hands-on embedded and systems projects</span></li>
+            <li><strong>Core stack</strong><span>C / C++, PIC, UART, I2C, SPI, Linux</span></li>
+          </ul>
+        </div>
+        <div class="hero-card reveal">
+          <div class="hero-card-top">
+            <img src="assets/avatar.svg" alt="Illustrated portrait placeholder for V M Bhuvanesh" />
+            <div>
+              <p class="hero-card-label">Currently focused on</p>
+              <h2>Embedded development with clean software fundamentals</h2>
+            </div>
+          </div>
+          <div class="signal-list">
+            <article>
+              <span>Languages</span>
+              <strong>C, C++, Embedded C</strong>
+            </article>
+            <article>
+              <span>Platforms</span>
+              <strong>PIC16F877A, Linux CLI</strong>
+            </article>
+            <article>
+              <span>Interfaces</span>
+              <strong>UART, SPI, I2C, Keypad, CLCD</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section grid-two" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Building dependable systems from the hardware layer up.</h2>
+          <p>
+            I completed my B.E. in Electronics & Communication and enjoy working where software meets hardware. My work spans microcontroller-based applications, system-level C programming, and Linux command-line tooling.
+          </p>
+        </div>
+        <div class="panel reveal">
+          <h3>Skills snapshot</h3>
+          <div class="skill-list">
+            <div>
+              <span>C / C++</span>
+              <div class="meter"><i style="width: 90%"></i></div>
+            </div>
+            <div>
+              <span>Embedded Systems</span>
+              <div class="meter"><i style="width: 80%"></i></div>
+            </div>
+            <div>
+              <span>Linux / Shell</span>
+              <div class="meter"><i style="width: 75%"></i></div>
+            </div>
+            <div>
+              <span>Data Structures & OOP</span>
+              <div class="meter"><i style="width: 75%"></i></div>
+            </div>
+            <div>
+              <span>UART / I2C / SPI</span>
+              <div class="meter"><i style="width: 70%"></i></div>
+            </div>
+            <div>
+              <span>Git / VS Code / MPLAB</span>
+              <div class="meter"><i style="width: 70%"></i></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work that shows my systems mindset.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="tag-row"><span>C</span><span>File I/O</span><span>Bitwise Ops</span></div>
+            <h3>LSB Image Steganography</h3>
+            <p>
+              Built an LSB-based steganography tool in C to embed and extract hidden messages from images, with secure sender/receiver key support and careful file-level handling.
+            </p>
+            <a href="https://github.com/Bhuvanesh211" target="_blank" rel="noreferrer">View Source</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="tag-row"><span>C</span><span>Compiler Basics</span><span>Parsing</span></div>
+            <h3>Lexical Analyzer</h3>
+            <p>
+              Created a C-based lexical analyzer that tokenizes source code into keywords, identifiers, literals, and operators while emphasizing robust parsing and error handling.
+            </p>
+            <a href="https://github.com/Bhuvanesh211" target="_blank" rel="noreferrer">View Source</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="tag-row"><span>Embedded C</span><span>PIC</span><span>Interrupts</span></div>
+            <h3>Micro Oven Control</h3>
+            <p>
+              Designed a PIC16F877A-based controller with timer-driven cooking modes, CLCD display support, and keypad interactions for a responsive embedded interface.
+            </p>
+            <a href="https://github.com/Bhuvanesh211" target="_blank" rel="noreferrer">View Source</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="tag-row"><span>Embedded C</span><span>Logging</span><span>Dashboard</span></div>
+            <h3>Car Black Box</h3>
+            <p>
+              Developed an embedded vehicle logger that tracks speed, gear changes, engine temperature, and critical events with password protection and real-time monitoring.
+            </p>
+            <a href="https://github.com/Bhuvanesh211" target="_blank" rel="noreferrer">View Source</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section grid-two" id="education">
+        <div class="panel reveal timeline">
+          <p class="eyebrow">Education</p>
+          <h2>B.E. in Electronics & Communication</h2>
+          <p class="timeline-meta">2019 — 2023 • JSS Science and Technology University, Mysuru</p>
+          <p>
+            Graduated with a CGPA of <strong>8.27 / 10</strong> and built a strong base in operating systems, computer networks, and automotive electronics.
+          </p>
+        </div>
+        <div class="panel reveal">
+          <p class="eyebrow">Strengths</p>
+          <h3>What I bring to a team</h3>
+          <ul class="bullet-list">
+            <li>Comfort with low-level debugging and structured problem solving.</li>
+            <li>Hands-on understanding of peripherals, timers, and microcontroller workflows.</li>
+            <li>Practical Linux command-line experience for development and automation.</li>
+            <li>A strong preference for maintainable, efficient, readable C code.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="certifications">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Certifications & Activities</p>
+          <h2>Continuous learning backed by hands-on participation.</h2>
+        </div>
+        <div class="cert-grid">
+          <article class="panel reveal">
+            <h3>Linux Commands and Shell Scripting</h3>
+            <p>Coursera certification focused on command-line productivity, shell fundamentals, and scripting workflows.</p>
+            <a href="https://www.coursera.org/" target="_blank" rel="noreferrer">Verify</a>
+          </article>
+          <article class="panel reveal">
+            <h3>8051 Microcontroller Course</h3>
+            <p>Training centered on embedded concepts, controller architecture, and practical microcontroller programming.</p>
+            <a href="https://bharatacharya.graphy.com/" target="_blank" rel="noreferrer">Verify</a>
+          </article>
+          <article class="panel reveal">
+            <h3>Leadership & Activities</h3>
+            <ul class="bullet-list compact">
+              <li>IEEE robotics workshop participant</li>
+              <li>NSS camp volunteer</li>
+              <li>Captain of the inter-branch football team</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-band reveal" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build something meaningful.</h2>
+          <p>
+            If you're looking for someone who enjoys embedded systems, low-level programming, and practical problem solving, I'd be happy to connect.
+          </p>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:vmbhuvanesh16@gmail.com">vmbhuvanesh16@gmail.com</a>
+          <a href="tel:+918861321832">+91 8861321832</a>
+          <a href="https://www.linkedin.com/in/v-m-bhuvanesh" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+          <a href="https://github.com/Bhuvanesh211" target="_blank" rel="noreferrer">GitHub Profile</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
